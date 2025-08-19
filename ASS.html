@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+    <head>
+       
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+        <link rel="stylesheet" href="style.css">
+        <title>latihan 1</title>
+    </head>
+    <body>
+       
+        <div class="container">
+            <h2>Form inputmaster dan stock Data Makanan</h2>
+            <form id="purchaseForm">
+                <label for="kode">kode produk:</label>
+                <input type="text" class="form-control" id="modal_kode">
+    
+                <label for="nama"> Nama Produk:</label>
+                <select id="modal_nama" name="nama" required>
+                    <option value="select nama">select product</option>
+                    <option value="Mie Bangladesh">Mie Bangladesh</option>
+                    <option value="Roti bakar">Roti Bakar</option>
+                    <option value="Pisang bakar">Pisang Bakar</option>
+                    <option value="Pancong">Pancong </option>
+                    <option value="Es teh">es teh</option>
+                    <option value="Kopi">Kopi</option>
+                    <option value="Susu">Susu</option>
+                </select>
+
+                <label for="produk">Harga Produk:</label>
+                <input type="number" id="modal_harga" name="harga" required />
+
+                <label for="satuan">Satuan</label>
+                <select id="modal_satuan" name="satuan" required>
+                    <option value=""></option>
+                    <option value="Piring">Piring</option>
+                    <option value="Mangkok">Mangkok</option>
+                    <option value="gelas">gelas</option>
+                </select>
+
+                <label for="kategori">Kategori</label>
+                <select id="modal_kategori" name="kategori" required>
+                    <option value="select kategori"></option>
+                    <option value="makanan berat">makanan berat</option>
+                    <option value="makanan ringan">makanan ringan</option>
+                    <option value="minuman panas">minuman panas</option>
+                    <option value="minuman dingin">minuman dingin</option>
+                </select>
+
+                <label for="gambar">URL Produk:</label>
+                <input type="text" class="form-control" id="modal_gambar">
+
+                <label for="stok">Stok awal </label>
+                <input type="number" id="modal_stok" name="stok" min="1" required />
+
+                <button type="button" onclick="add()" id="simpan1">Tambah Pembelian</button>
+                <button type="button" onclick="datasimpan()" id="simpan2">Simpan</button>
+
+                <h3>Daftar Pembelian</h3>
+                <table class="table" border="1" id="purchaseTable">
+                    <thead>
+                        <tr>
+                            <th scope="col">No</th>
+                            <th scope="col">Kode Produk</th>
+                            <th scope="col">Nama Produk</th>
+                            <th scope="col">Harga Produk</th>
+                            <th scope="col">Satuan Produk</th>
+                            <th scope="col">Kategori Produk</th>
+                            <th scope="col">Stok Produk</th>
+                            <th scope="col">Gambar Produk</th>
+                            <th scope="col">Modify</th>
+                        </tr>
+                    </thead>
+                    <tbody id="data">
+                
+                
+                
+                    </tbody>
+                </table>
+            </div>
+            </form>
+        </div>
+    </div>
+    
+    </body>
+    
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js" integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN" crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js" integrity="sha384-B4gt1jrGC7Jh4AgTPSdUtOBvfO8shuf57BaghqFfPlYxofvL8/KUEfYiJOMMV+rV" crossorigin="anonymous"></script>
+    <script src="bowoo.js"></script>
+  
+</body>
+</html>
